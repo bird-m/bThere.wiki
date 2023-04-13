@@ -18,5 +18,7 @@ bThere, an RSVPify clone enables event planners to customize and distribute RSVP
 ## Bonus
 1. Create sub-events with their own guests lists through tagging system (2 days)
 2. permit associated guests to rsvp for one another (1 day)
-3. guest specific passwords
-4. email confirmation sent to guest
+3. permit guests to modify previous submissions
+4. guest specific passwords
+5. email confirmation sent to guest
+6. provide guest account where they can view all the forms they have submitted (based on phone number linking)
