@@ -12,7 +12,7 @@ bThere, an RSVPify clone enables event planners to customize and distribute RSVP
 * event organizer can view guest responses
 ### 5. Make event private with a custom guest list and password (2 days)
 * organizer can create guest list and set event password
-6. permit associated guests to rsvp for one another (1 day)
+### 6. permit associated guests to rsvp for one another (1 day)
 * associated guests can RSVP for others
 
 ## Bonus
