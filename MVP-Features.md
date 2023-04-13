@@ -1,6 +1,8 @@
 bThere, an RSVPify clone enables event planners to customize and distribute RSVP forms for private and public multi-day events. One distributed they can track responses through the dashboard
 
-1. Hosting
+## 1. Hosting
+* test
+
 2. New account creation, login/signup via SMS and guest/demo login (3 days)
 3. Build, Store, and dynamically regenerate custom forms (3 days)
 4. Enable guests to submit forms (2 days)
