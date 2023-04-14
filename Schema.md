@@ -29,6 +29,7 @@
 | prompt      | string    | not null                       |
 | description | string    |                                |
 | type        | string    | not null                       |
+| required     | boolean    | not null |
 | form_id     | bigint    | not null, indexed, foreign key |
 
 - `has_many options`
