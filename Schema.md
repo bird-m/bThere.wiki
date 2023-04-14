@@ -6,6 +6,10 @@
 | `phone`         | bigint    | not null, indexed, unique |
 | `session_token` | string    | not null, indexed, unique |
 
+- index on `phone, unique: true`
+- index on `session_token, unique: true`
+- `has_many forms`
+
 ## forms
 | column  | data type | details                        |
 | ------- | --------- | ------------------------------ |
@@ -13,6 +17,10 @@
 | name    | string    | not null, unique               |
 | pin     | string    |                                |
 | user_id | bigint    | not null, indexed, foreign key |
+
+- `has_many questions`
+- `has_many responses`
+- `belongs_to user`
 
 ## questions
 | column      | data type | details                        |
@@ -23,6 +31,9 @@
 | type        | string    | not null                       |
 | form_id     | bigint    | not null, indexed, foreign key |
 
+- `has_many options`
+- `belongs_to form`
+
 ## responses
 
 | column      | data type | details                        |
@@ -32,3 +43,5 @@
 | form_id     | bigint    | not null, indexed, foreign key |
 | question_id | bigint    | not null, indexed, foreign key |
 
+- `belongs to form`
+- `belongs to question`
