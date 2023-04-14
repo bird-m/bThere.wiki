@@ -1,10 +1,10 @@
 ## users
-| column        | data type | details                   |
-| ------------- | --------- | ------------------------- |
-| `id`            | bigint    | not null, primary key     |
-| `name`          | string    | null                      |
-| `phone`         | bigint    | not null, indexed, unique |
-| `session_token` | string    | not null, indexed, unique |
+| column        | data type | details                   |note|
+| ------------- | --------- | ------------------------- |------------------------- |
+| `id`            | bigint    | not null, primary key     ||
+| `name`          | string    | null                      ||
+| `phone`         | bigint    | not null, indexed, unique |using phone + OTP in place of email/password|
+| `session_token` | string    | not null, indexed, unique ||
 
 - index on `phone, unique: true`
 - index on `session_token, unique: true`
