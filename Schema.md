@@ -3,7 +3,7 @@
 | ------------- | --------- | ------------------------- |------------------------- |
 | `id`            | bigint    | not null, primary key     ||
 | `name`          | string    | null                      ||
-| `phone`         | bigint    | not null, indexed, unique |using phone + OTP in place of email/password|
+| `phone`         | bigint    | not null, indexed, unique |would like to use phone + OTP in place of email/password|
 | `session_token` | string    | not null, indexed, unique ||
 
 - index on `phone, unique: true`
