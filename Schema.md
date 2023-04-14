@@ -1,4 +1,4 @@
-### users
+## users
 | column        | data type | details                   |
 | ------------- | --------- | ------------------------- |
 | id            | bigint    | not null, primary key     |
@@ -6,7 +6,7 @@
 | phone         | bigint    | not null, indexed, unique |
 | session_token | string    |
 
-### forms
+## forms
 | column  | data type | details                        |
 | ------- | --------- | ------------------------------ |
 | id      | bigint    | not null, primary key          |
@@ -14,7 +14,7 @@
 | pin     | string    |                                |
 | user_id | bigint    | not null, indexed, foreign key |
 
-### questions
+## questions
 | column      | data type | details                        |
 | ----------- | --------- | ------------------------------ |
 | id          | bigint    | not null, primary key          |
@@ -23,7 +23,7 @@
 | type        | string    | not null                       |
 | form_id     | bigint    | not null, indexed, foreign key |
 
-### responses
+## responses
 
 | column      | data type | details                        |
 | ----------- | --------- | ------------------------------ |
