@@ -1,4 +1,4 @@
-## users
+## `users`
 | column        | data type | details                   |note|
 | ------------- | --------- | ------------------------- |------------------------- |
 | `id`            | bigint    | not null, primary key     ||
