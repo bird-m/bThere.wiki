@@ -1,5 +1,4 @@
-```
-entities: {
+```entities: {
   forms: {
     1: {
       id: 1,
@@ -45,5 +44,4 @@ entities: {
   session: {
     userId: 1
   }
-}
-```
+}```
