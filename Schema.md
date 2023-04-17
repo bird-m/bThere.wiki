@@ -10,7 +10,7 @@
 - index on `session_token, unique: true`
 - `has_many forms`
 
-## forms
+## `forms`
 | column  | data type | details                        |
 | ------- | --------- | ------------------------------ |
 | `id`      | bigint    | not null, primary key          |
@@ -22,7 +22,7 @@
 - `has_many responses`
 - `belongs_to user`
 
-## questions
+## `questions`
 | column      | data type | details                        |
 | ----------- | --------- | ------------------------------ |
 | `id`          | bigint    | not null, primary key          |
@@ -35,7 +35,7 @@
 - `has_many options`
 - `belongs_to form`
 
-## responses
+## `responses`
 
 | column      | data type | details                        |
 | ----------- | --------- | ------------------------------ |
