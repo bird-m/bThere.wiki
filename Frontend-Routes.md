@@ -1,0 +1,15 @@
+- `/`
+  - `Splash`
+- `/signin`
+  - `SessionForm`
+- `/forms`
+  - `FormIndex`
+    - `FormIndexItem`
+- `/forms/new`
+  - `formForm`
+    - `formQuestion`
+      - `questionOptions`
+- `/form/:formId`
+  - `formForm`
+    - `formQuestion`
+      - `questionOptions`
