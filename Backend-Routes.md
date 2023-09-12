@@ -1,7 +1,7 @@
 ## HTML
 - `GET /` - `StaticPagesController#FrontendIndex`
 
-API Endpoints
+# API Endpoints
 ## `Users`
 - `POST /api/users` - sign up
 
